@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "835117207769",
+    "project_id": "aplikasi-hr-24011130444",
+    "storage_bucket": "aplikasi-hr-24011130444.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:835117207769:android:b3ff1ec5c618c7a6346ec8",
+        "android_client_info": {
+          "package_name": "com.example.aplikasi_hr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "835117207769-i3h158o549b0japavgin2usb57jo4vg6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aplikasi_hr",
+            "certificate_hash": "12e4e7a05c6ea3fd4ec7a5b0fc0674e701b1be2e"
+          }
+        },
+        {
+          "client_id": "835117207769-ksletkih64da08om4s4anvrorl9f48r8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6YGx0veL86MceG399n2dxjUnZGtipZ-g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "835117207769-ksletkih64da08om4s4anvrorl9f48r8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "835117207769-clfn4q13ipphj4i9tf71k1r27gdmvcqq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aplikasiHr"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
